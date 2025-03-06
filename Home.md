@@ -20,5 +20,6 @@ Esta aplicación es nuestro **proyecto colaborativo final del ciclo**, en el que
 - 🖥️ **Node.js** para el backend.  
 
 ![Purple Abstract Graphic Design LinkedIn Article Cover Image](https://github.com/user-attachments/assets/1d6a62c7-26ef-4b8a-a2fc-3ec85800a49b)
+![Purple Abstract Graphic Design LinkedIn Article Cover Image](https://github.com/user-attachments/assets/451c495d-8455-4b30-abcf-600118f53691)
 
 ---
