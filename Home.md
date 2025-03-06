@@ -19,4 +19,6 @@ Esta aplicación es nuestro **proyecto colaborativo final del ciclo**, en el que
 - 🎨 **Angular** para el desarrollo del frontend.  
 - 🖥️ **Node.js** para el backend.  
 
+![Purple Abstract Graphic Design LinkedIn Article Cover Image](https://github.com/user-attachments/assets/1d6a62c7-26ef-4b8a-a2fc-3ec85800a49b)
+
 ---
