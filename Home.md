@@ -21,5 +21,10 @@ Esta aplicación es nuestro **proyecto colaborativo final del ciclo**, en el que
 
 ![Purple Abstract Graphic Design LinkedIn Article Cover Image](https://github.com/user-attachments/assets/1d6a62c7-26ef-4b8a-a2fc-3ec85800a49b)
 ![Purple Abstract Graphic Design LinkedIn Article Cover Image](https://github.com/user-attachments/assets/451c495d-8455-4b30-abcf-600118f53691)
+![1](https://github.com/user-attachments/assets/0ea7bd90-6389-486f-916e-93f5f235c841)
+![2](https://github.com/user-attachments/assets/91f3d176-ab01-494f-88bb-bec72a75efdf)
+![3](http
+![4](https://github.com/user-attachments/assets/b70917fa-2145-4ffc-a235-db8e213891f3)
+s://github.com/user-attachments/assets/cc441ebf-2994-4c7c-b202-e1a10f08bf22)
 
 ---
