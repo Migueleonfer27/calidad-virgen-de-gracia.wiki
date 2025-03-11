@@ -23,6 +23,6 @@ Esta aplicación es nuestro **proyecto colaborativo final del ciclo**, en el que
 ![1](https://github.com/user-attachments/assets/0ea7bd90-6389-486f-916e-93f5f235c841)
 ![2](https://github.com/user-attachments/assets/82a2ce8f-32b2-4df2-a5a7-9f3dc36cb24b)
 ![4](https://github.com/user-attachments/assets/90f85825-b5c4-4a2f-a978-d4c94a1357d8)
-![3](https://github.com/user-attachments/assets/79db96fe-fdfa-4fdd-8a87-b3c3a315e7c7)
+![3](https://github.com/user-attachments/assets/fcd8e229-8ab9-4b5a-8529-08935fdfc6df)
 
 ---
